@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-12-04",
   "_note": "所有 pubmedUrl 均經網路搜尋逐一驗證；無法確認 PMID 者使用 PubMed 搜尋連結或期刊直連，標記 [搜尋連結]",
   "papers": [
     {
@@ -452,7 +452,7 @@
       "id": "zdzieblik2021_body",
       "title": "The Influence of Specific Bioactive Collagen Peptides on Body Composition and Muscle Strength in Middle-Aged, Untrained Men: A Randomized Controlled Trial",
       "authors": "Zdzieblik et al.",
-      "journal": "Nutrients",
+      "journal": "International Journal of Environmental Research and Public Health",
       "year": 2021,
       "brand": "BODYBALANCE",
       "tags": [
@@ -620,7 +620,7 @@
         "CMJ立定跳遠",
         "康復生物力學"
       ],
-      "summary": "55名主要久坐男性（平均年齡26.1±5.1歲），每天15克（PeptENDURE 10克+TENDOFORTE 5克），持續12周。最大自主收縮力（MVC）、力量發展速率（RFD）、立定跳遠高度（CMJ）在測量前後24和48小時均顯著增加。",
+      "summary": "55名主要久坐男性（平均年齡26.1±5.1歲），每天15克（PeptENDURE 10克+TENDOFORTE 5克），持續12周。最大自主收縮力（MVC）、力量發展速率（RFD）、立定跳遠高度（CMJ）在測量前後24和48小時均顯著增加。（與另一篇 Bischof 論文為同一試驗 NCT05220371 的同一批受試者，不是兩個獨立證據。）",
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38035363/"
     },
     {
@@ -636,7 +636,7 @@
         "乳酸脫氫酶",
         "2024最新"
       ],
-      "summary": "55名主要久坐男性，每天15克（PeptENDURE 10克+TENDOFORTE 5克），持續12周。全身肌肉壓力標誌物顯著下降，肌肉損傷標誌物（肌紅蛋白、肌酸激酶、乳酸脫氫酶）在0、24和48小時測量均顯著降低，表明運動後恢復能力顯著提升。",
+      "summary": "55名主要久坐男性，每天15克（PeptENDURE 10克+TENDOFORTE 5克），持續12周。全身肌肉壓力標誌物顯著下降，肌肉損傷標誌物（肌紅蛋白、肌酸激酶、乳酸脫氫酶）在0、24和48小時測量均顯著降低，表明運動後恢復能力顯著提升。（與另一篇 Bischof 論文為同一試驗 NCT05220371 的同一批受試者，不是兩個獨立證據。）",
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38590831/"
     },
     {
@@ -703,7 +703,7 @@
       "id": "NCT07516756",
       "title": "Effect of Collagen Peptides on Skin Health（BCP-Skin）",
       "sponsor": "Collagen Research Institute（中國單一試驗中心）",
-      "status": "已完成，待發表",
+      "status": "已完成，未發表（2024-10-04 完成，至今約 26 個月）",
       "period": "66名35–55歲女性 · 8周",
       "note": "VERISOL® 2.5 g/日 vs 安慰劑",
       "url": "https://clinicaltrials.gov/study/NCT07516756"
@@ -712,10 +712,19 @@
       "id": "NCT06689761",
       "title": "Specific Collagen Peptides 與跑步經濟性（跟腱／髕腱適應）",
       "sponsor": "University of Vienna／Collagen Research Institute",
-      "status": "邀請制收案中",
+      "status": "登記逾期未更新",
       "period": "男性約60名 · 12周",
-      "note": "15 g/日，耐力訓練 vs 併行訓練四組",
+      "note": "15 g/日，耐力訓練 vs 併行訓練四組。登記仍寫「邀請制收案」，原定 2025-05 完成，最後驗證日 2024-11",
       "url": "https://clinicaltrials.gov/study/NCT06689761"
+    },
+    {
+      "id": "NCT06061315",
+      "title": "Collagen Peptides + Resistance Training on Body Composition and Muscle Strength in Untrained Men",
+      "sponsor": "University of Southern Denmark（合作：Collagen Research Institute）",
+      "status": "已完成，未發表",
+      "period": "預計80名 30–60歲過重未受訓男性",
+      "note": "膠原胜肽 vs 安慰劑（二氧化矽）配合阻力訓練；設計與 Zdzieblik 2021 相近，可視為外部團隊的重複驗證",
+      "url": "https://clinicaltrials.gov/study/NCT06061315"
     }
   ],
   "patents": [
