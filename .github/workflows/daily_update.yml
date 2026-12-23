@@ -1,8 +1,10 @@
-name: GELITA BCP PubMed Daily Update
+name: GELITA BCP PubMed Update (manual)
 
 on:
-  schedule:
-    - cron: '0 2 * * *'   # 每天 UTC 02:00（台灣時間 10:00）執行
+  # 每日排程已停用，改為每月 1 號統一查論文、臨床試驗與專利。
+  # 要恢復每日執行，取消下面兩行的註解：
+  # schedule:
+  #   - cron: '0 2 * * *'   # 每天 UTC 02:00（台灣時間 10:00）
   workflow_dispatch:        # 允許手動觸發
 
 jobs:

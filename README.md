@@ -8,7 +8,7 @@
 
 ## 核心特色
 
-**7 大品牌系列 · 38 篇臨床文獻 · 每日自動更新**
+**7 大品牌系列 · 44 篇文獻 · 每月更新**
 
 | 品牌 | 目標組織 | 代表性臨床數據 |
 |------|----------|----------------|
@@ -34,7 +34,7 @@ PubMed API  →  update_papers.py  →  Gemini AI 分析  →  data.json
 
 - **前端**：HTML5 + Tailwind CSS + Vanilla JavaScript（單檔架構，無需建置工具）
 - **資料庫**：`data.json`（所有論文的結構化中文摘要與 PubMed 連結）
-- **自動化**：GitHub Actions，每日台灣時間 10:00 自動執行
+- **自動化**：每月 1 號查論文、臨床試驗與專利，核對後更新；GitHub Actions 的 PubMed 腳本保留為手動執行
 - **AI 分析**：Google Gemini 1.5 Flash，萃取受試者、劑量、量化結果生成中文摘要
 
 ---
@@ -44,18 +44,20 @@ PubMed API  →  update_papers.py  →  Gemini AI 分析  →  data.json
 ```
 gelita-collagen/
 ├── index.html               # 網頁主程式（品牌卡片、文獻列表、機制圖解）
-├── data.json                # 核心文獻資料庫（38 篇，含 PubMed 直連）
+├── data.json                # 核心資料庫（44 篇論文、4 個臨床試驗、1 個專利）
 ├── update_papers.py         # 自動更新腳本 v2.0
 └── .github/
     └── workflows/
-        └── daily_update.yml # GitHub Actions 排程設定
+        └── daily_update.yml # PubMed 腳本（僅手動執行）
 ```
 
 ---
 
-## 自動更新機制
+## 更新機制
 
-每日台灣時間 10:00，GitHub Actions 自動執行以下流程：
+每月 1 號搜尋論文、臨床試驗與專利，核對後更新 `data.json`。
+
+另可在 GitHub Actions 手動執行 PubMed 腳本，流程如下：
 
 1. **三層搜尋策略**
    - 品牌名稱搜尋（VERISOL / FORTIGEL 等直接命中）
