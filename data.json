@@ -1,7 +1,23 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-31",
   "_note": "所有 pubmedUrl 均經網路搜尋逐一驗證；無法確認 PMID 者使用 PubMed 搜尋連結或期刊直連，標記 [搜尋連結]",
   "papers": [
+    {
+      "id": "chang2027_tendon_review",
+      "title": "Collagen Supplementation for Tendon Health in Athletes: Dietary Context, Tendon Adaptation, Tendinopathy, and Return-to-Sport Outcomes: A Critical Narrative Review",
+      "authors": "Chang, Lee, Wu & Yeh",
+      "journal": "Nutrients",
+      "year": 2027,
+      "brand": "META",
+      "tags": [
+        "敘述性回顧",
+        "非GELITA專屬",
+        "臨床效益未定"
+      ],
+      "summary": "台灣慈濟大學團隊的批判性敘述回顧（非統合分析、非新試驗），討論一般膠原蛋白與明膠，並非專論GELITA產品，但引用了Jerger、Balshaw、Praet等GELITA胜肽研究。健康受試者中，部分試驗的肌腱截面積或硬度增幅較大，部分與安慰劑相近。跟腱病前導試驗（20人）3個月VISA-A改善12.6分，安慰劑組5.3分；另一項36名男性菁英運動員的會議摘要則顯示運動時疼痛無組間差異。作者結論：臨床效益及是否優於其他蛋白質仍不確定，也沒有對照數據證明能提早重返運動或減少復發。",
+      "doi": "10.3390/nu0004697432",
+      "pubmedUrl": "https://www.mdpi.com/2072-6643/19/1/131"
+    },
     {
       "id": "pmid_39060741",
       "title": "Impact of Collagen Peptide Supplementation in Combination with Long-Term Physical Training on Strength, Musculotendinous Remodeling, Functional Recovery, and Body Composition in Healthy Adults: A Systematic Review with Meta-analysis",
