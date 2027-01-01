@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "_note": "所有 pubmedUrl 均經網路搜尋逐一驗證；無法確認 PMID 者使用 PubMed 搜尋連結或期刊直連，標記 [搜尋連結]",
   "papers": [
     {
@@ -17,6 +17,22 @@
       "summary": "台灣慈濟大學團隊的批判性敘述回顧（非統合分析、非新試驗），討論一般膠原蛋白與明膠，並非專論GELITA產品，但引用了Jerger、Balshaw、Praet等GELITA胜肽研究。健康受試者中，部分試驗的肌腱截面積或硬度增幅較大，部分與安慰劑相近。跟腱病前導試驗（20人）3個月VISA-A改善12.6分，安慰劑組5.3分；另一項36名男性菁英運動員的會議摘要則顯示運動時疼痛無組間差異。作者結論：臨床效益及是否優於其他蛋白質仍不確定，也沒有對照數據證明能提早重返運動或減少復發。",
       "doi": "10.3390/nu0004697432",
       "pubmedUrl": "https://www.mdpi.com/2072-6643/19/1/131"
+    },
+    {
+      "id": "grimes2026_skin_metaanalysis",
+      "title": "Hydrolyzed Collagen for Skin Aging Meta-Analyses Are Unreliable",
+      "authors": "Grimes & Mahto",
+      "journal": "Journal of Cosmetic Dermatology",
+      "year": 2026,
+      "brand": "META",
+      "tags": [
+        "陰性結果",
+        "皮膚統合分析再檢驗",
+        "非GELITA專屬"
+      ],
+      "summary": "獨立團隊重新檢驗兩篇口服水解膠原蛋白的皮膚統合分析，發現原始數據抄錄錯誤，也把不同測量方法混在一起。用更正後的數據依劑量重算（保濕16篇、彈性18篇），看不到劑量越高效果越好的關係，研究間差異極大；作者認為現有研究不足以證明補充有效，並指出多數試驗由業者出資。分析涵蓋多種品牌與複方產品，其中一篇原統合分析納入了GELITA的Proksch 2013；這不是VERISOL®的專門檢驗，不能單獨用來判定它無效。",
+      "doi": "10.1111/jocd.71208",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43047302/"
     },
     {
       "id": "pmid_39060741",
@@ -230,6 +246,22 @@
       ],
       "summary": "66名35至55歲女性每天服用VERISOL® 2.5克（牛源SCPs）持續8周。8周後眼周皺紋體積較安慰劑組顯著減少25%，皮膚彈性提高9%，皮膚含水量增加26%（第4周已+18%）。",
       "pubmedUrl": "https://www.mdpi.com/2079-9284/12/2/79"
+    },
+    {
+      "id": "jockel2022_periodontal",
+      "title": "Impact of a Specific Collagen Peptide Food Supplement on Periodontal Inflammation in Aftercare Patients—A Randomised Controlled Trial",
+      "authors": "Jockel-Schneider et al.",
+      "journal": "Nutrients",
+      "year": 2022,
+      "brand": "VERISOL",
+      "tags": [
+        "牙周發炎",
+        "探測出血↓",
+        "雙盲RCT"
+      ],
+      "summary": "39名牙周病後續照護患者（雙盲RCT），專業潔牙後每天服用VERISOL® B 5克或安慰劑，共90天。探測出血部位由10.4%降至3.0%，安慰劑組由14.2%降至9.4%（效果量0.86）；牙周發炎表面積與牙齦指數也較安慰劑組改善，牙菌斑則無組間差異。人數少、追蹤僅3個月；GELITA出資並提供產品。",
+      "doi": "10.3390/nu14214473",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/36364735/"
     },
     {
       "id": "clark2008",
@@ -553,11 +585,11 @@
       "brand": "TENDOFORTE",
       "tags": [
         "跟腱病",
-        "恢復跑步",
+        "VISA-A +12.6 vs +5.3",
         "復健",
-        "2倍康復率"
+        "前導研究"
       ],
-      "summary": "18名慢性跟腱病患者（交叉設計），每天TENDOFORTE®配合小腿離心強化訓練共6個月，3個月時互換組別。TENDOFORTE®加速VISA-A疼痛與功能改善，18人中12人在3個月內恢復跑步；作者註明為前導研究，需更大型試驗確認。",
+      "summary": "20名慢性跟腱病患者（交叉設計，18人完成6個月），每天TENDOFORTE®配合小腿離心強化訓練，3個月時互換組別。前3個月VISA-A功能疼痛分數增加12.6分，安慰劑組5.3分；血管增生則無組間差異，研究期間也沒有人恢復到受傷前的運動水準。作者註明為前導研究，需更大型試驗確認；由GELITA出資。",
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30609761/"
     },
     {
@@ -633,10 +665,10 @@
       "tags": [
         "MVC最大收縮力",
         "力量發展速率RFD",
-        "CMJ立定跳遠",
+        "CMJ下蹲跳",
         "康復生物力學"
       ],
-      "summary": "55名主要久坐男性（平均年齡26.1±5.1歲），每天15克（PeptENDURE 10克+TENDOFORTE 5克），持續12周。最大自主收縮力（MVC）、力量發展速率（RFD）、立定跳遠高度（CMJ）在測量前後24和48小時均顯著增加。（與另一篇 Bischof 論文為同一試驗 NCT05220371 的同一批受試者，不是兩個獨立證據。）",
+      "summary": "75名男性隨機分派，55人完成並納入分析，每天15克（PeptENDURE 10克+TENDOFORTE 5克），持續12周。運動造成肌肉損傷後，最大自主收縮力（MVC）、力量發展速率（RFD）與下蹲跳高度（CMJ）恢復得比安慰劑組快；肌肉痠痛與身體組成則無組間差異。中途退出較多，MVC與RFD僅分析40人；GELITA出資。（與另一篇 Bischof 論文為同一試驗 NCT05220371 的同一批受試者，不是兩個獨立證據。）",
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38035363/"
     },
     {
@@ -652,7 +684,7 @@
         "乳酸脫氫酶",
         "2024最新"
       ],
-      "summary": "55名主要久坐男性，每天15克（PeptENDURE 10克+TENDOFORTE 5克），持續12周。全身肌肉壓力標誌物顯著下降，肌肉損傷標誌物（肌紅蛋白、肌酸激酶、乳酸脫氫酶）在0、24和48小時測量均顯著降低，表明運動後恢復能力顯著提升。（與另一篇 Bischof 論文為同一試驗 NCT05220371 的同一批受試者，不是兩個獨立證據。）",
+      "summary": "75名男性隨機分派，55人完成，每天15克（PeptENDURE 10克+TENDOFORTE 5克），持續12周。運動後至48小時的肌紅蛋白、肌酸激酶、乳酸脫氫酶總量（曲線下面積）增幅低於安慰劑組；發炎指標hsCRP則無差異。各指標實際分析40至45人。（與另一篇 Bischof 論文為同一試驗 NCT05220371 的同一批受試者，不是兩個獨立證據。）",
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38590831/"
     },
     {
@@ -719,7 +751,7 @@
       "id": "NCT07516756",
       "title": "Effect of Collagen Peptides on Skin Health（BCP-Skin）",
       "sponsor": "Collagen Research Institute（中國單一試驗中心）",
-      "status": "已完成，未發表（2024-10-04 完成，至今約 26 個月）",
+      "status": "已完成，未發表（2024-10-04 完成，至今約 27 個月）",
       "period": "66名35–55歲女性 · 8周",
       "note": "VERISOL® 2.5 g/日 vs 安慰劑",
       "url": "https://clinicaltrials.gov/study/NCT07516756"
@@ -728,19 +760,64 @@
       "id": "NCT06689761",
       "title": "Specific Collagen Peptides 與跑步經濟性（跟腱／髕腱適應）",
       "sponsor": "University of Vienna／Collagen Research Institute",
-      "status": "登記逾期未更新",
+      "status": "狀態不明（登記逾期未更新）",
       "period": "男性約60名 · 12周",
-      "note": "15 g/日，耐力訓練 vs 併行訓練四組。登記仍寫「邀請制收案」，原定 2025-05 完成，最後驗證日 2024-11",
+      "note": "15 g/日，耐力訓練 vs 併行訓練四組。原定 2025-05 完成，最後驗證日 2024-11；ClinicalTrials.gov 因逾期未更新，已標為「狀態不明」",
       "url": "https://clinicaltrials.gov/study/NCT06689761"
     },
     {
       "id": "NCT06061315",
       "title": "Collagen Peptides + Resistance Training on Body Composition and Muscle Strength in Untrained Men",
       "sponsor": "University of Southern Denmark（合作：Collagen Research Institute）",
-      "status": "已完成，未發表",
-      "period": "預計80名 30–60歲過重未受訓男性",
+      "status": "已完成，未發表（2024-11-23 完成，至今約 25 個月）",
+      "period": "實際收案80名 30–60歲過重未受訓男性",
       "note": "膠原胜肽 vs 安慰劑（二氧化矽）配合阻力訓練；設計與 Zdzieblik 2021 相近，可視為外部團隊的重複驗證",
       "url": "https://clinicaltrials.gov/study/NCT06061315"
+    },
+    {
+      "id": "NCT07871318",
+      "title": "Nutraceutical + Physiotherapy for Rotator Cuff Tendinopathy（旋轉肌腱病變）",
+      "sponsor": "Policlinico di Bari（義大利）",
+      "status": "已完成，未發表（2025-05-05 完成，2026-10 才登記）",
+      "period": "42名 · 90天",
+      "note": "Doltendix® 複方（含 TENDOFORTE® 膠原胜肽、蝦紅素、白藜蘆醇、維生素C）＋物理治療 vs 只做物理治療；沒有安慰劑，複方無法單獨歸因於膠原胜肽。登記只寫「生物活性膠原胜肽」，TENDOFORTE® 是依產品販售頁成分判斷",
+      "url": "https://clinicaltrials.gov/study/NCT07871318"
+    },
+    {
+      "id": "NCT06971029",
+      "title": "VERISOL vs Peptech 膠原胜肽（眼周細紋、膚質）",
+      "sponsor": "Federal University of São Paulo（巴西）",
+      "status": "登記寫「尚未收案」，但部分結果已於 2026 發表",
+      "period": "預計150名 35–58歲女性 · 3個月",
+      "note": "登記有 VERISOL® 2.5 g/日組，但引用此登記號的論文（PMID 41588262，119人）只報告競品 Peptpure® 與未補充組，全文沒有提到 VERISOL®",
+      "url": "https://clinicaltrials.gov/study/NCT06971029"
+    },
+    {
+      "id": "NCT07011225",
+      "title": "復健＋水解膠原 vs 乳清蛋白（慢性阻塞性肺病）",
+      "sponsor": "Federal University of São Paulo（巴西）",
+      "status": "進行中，已停止收案",
+      "period": "預計320名 · 90天 → 預計 2027-12 完成",
+      "note": "其中一組使用 VERISOL® 2.5 g/日，另有 Peptech 膠原胜肽組；主要指標為血中發炎與調節因子",
+      "url": "https://clinicaltrials.gov/study/NCT07011225"
+    },
+    {
+      "id": "NCT07450625",
+      "title": "Collagendep 用於硬化性苔癬脂肪移植後（外陰乾燥）",
+      "sponsor": "San Gallicano Dermatological Institute IRCCS（義大利）",
+      "status": "尚未收案（登記最後更新 2026-03）",
+      "period": "預計40名 · 120天 → 預計 2027-02 完成",
+      "note": "含 VERISOL®、玻尿酸與草本萃取的複方，結果無法單獨歸因於膠原胜肽",
+      "url": "https://clinicaltrials.gov/study/NCT07450625"
+    },
+    {
+      "id": "NCT06464718",
+      "title": "Collagen Peptide + 鈣／維生素D（停經後骨質缺乏）",
+      "sponsor": "Frontier Medical and Dental College（巴基斯坦）",
+      "status": "已完成，查無論文（2023-01-16 完成）",
+      "period": "30名 · 前導RCT",
+      "note": "FORTIBONE® 5 g/日＋鈣與維生素D vs 只補鈣與維生素D；2024-06 事後登記",
+      "url": "https://clinicaltrials.gov/study/NCT06464718"
     }
   ],
   "patents": [
@@ -748,8 +825,64 @@
       "id": "US11673940B2",
       "title": "Recombinant production of a collagen peptide preparation and use thereof",
       "status": "已核准（2023-06-13）",
-      "note": "重組表達＋水解製得平均分子量1–7 kDa膠原胜肽；發明人含 Steffen Oesser",
+      "note": "重組表達＋水解製得平均分子量1–7 kDa膠原胜肽；發明人含 Steffen Oesser；Google Patents 標示有效，推估 2039-11 到期（非正式法律認定）",
       "url": "https://patents.google.com/patent/US11673940B2/en"
+    },
+    {
+      "id": "US12807978B2",
+      "title": "Recombinant production of a collagen peptide preparation and use thereof",
+      "status": "已核准（2026-11-24）",
+      "note": "US11673940B2 的接續案：重組表達＋酵素水解，平均分子量 1–7 kDa，並要求胜肽至少部分羥基化；Google Patents 標示有效，推估 2041-01 到期（非正式法律認定）",
+      "url": "https://patents.google.com/patent/US12807978B2/en"
+    },
+    {
+      "id": "US12528857B2",
+      "title": "Nutritionally-optimized collagen peptide",
+      "status": "已核准（2026-01-20）",
+      "note": "合成或重組膠原胜肽，提高必需胺基酸含量以改善營養價值；Google Patents 標示有效，推估 2043-02 到期（非正式法律認定）",
+      "url": "https://patents.google.com/patent/US12528857B2/en"
+    },
+    {
+      "id": "US12138297B2",
+      "title": "Collagen hydrolysate for use with skin disorders and intestinal disorders",
+      "status": "已核准（2024-11-12）",
+      "note": "口服膠原水解物用於神經性皮膚炎（異位性皮膚炎）；Google Patents 標示有效，推估 2041-07 到期（非正式法律認定）",
+      "url": "https://patents.google.com/patent/US12138297B2/en"
+    },
+    {
+      "id": "US12023369B2",
+      "title": "Use of collagen hydrolysate for improving endurance performance and for stimulating lipid catabolism",
+      "status": "已核准（2024-07-02）",
+      "note": "每日口服 12.5–20 g 膠原水解物，提升粒線體活性與耐力表現；US11235034B2 的後續案；Google Patents 標示有效，推估 2038-01 到期（非正式法律認定）",
+      "url": "https://patents.google.com/patent/US12023369B2/en"
+    },
+    {
+      "id": "US11235034B2",
+      "title": "Use of collagen hydrolysate for improving endurance performance and for stimulating lipid catabolism",
+      "status": "已核准（2022-02-01）",
+      "note": "每日口服 12.5–20 g，且補充品不含其他生理活性成分；Google Patents 標示有效，推估 2037-08 到期（非正式法律認定）",
+      "url": "https://patents.google.com/patent/US11235034B2/en"
+    },
+    {
+      "id": "US10364283B2",
+      "title": "Collagen hydrolysate and use thereof",
+      "status": "已核准（2019-07-30）",
+      "note": "B 型骨明膠酵素水解，平均分子量 4–8 kDa，骨骼健康用途；Google Patents 標示有效，推估 2034-08 到期（非正式法律認定）",
+      "url": "https://patents.google.com/patent/US10364283B2/en"
+    },
+    {
+      "id": "US9072724B2",
+      "title": "Collagen hydrolysate for use to improve the health of human skin, hair and/or nails",
+      "status": "已核准（2015-07-07）",
+      "note": "皮膚、頭髮、指甲用途；至少 90% 分子量低於 3.5 kDa；Google Patents 標示有效，推估 2031-09 到期（非正式法律認定）",
+      "url": "https://patents.google.com/patent/US9072724B2/en"
+    },
+    {
+      "id": "US20230241154A1",
+      "title": "Collagen hydrolysate as an active substance for delaying ageing",
+      "status": "申請中（2023-08-03 公開，尚未核准）",
+      "note": "延緩細胞老化用途；第三方網站顯示 2026-02 收到美國專利局非最終核駁，未能向官方查證",
+      "url": "https://patents.google.com/patent/US20230241154A1/en"
     }
   ]
 }
